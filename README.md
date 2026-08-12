@@ -1,5 +1,8 @@
 # appcraft_notifications
 
+[![Pub Version](https://img.shields.io/pub/v/appcraft_notifications)](https://pub.dev/packages/appcraft_notifications)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 Firebase Cloud Messaging and local notifications behind one API.
 
 The package receives messages in all three states, shows a local copy of a
