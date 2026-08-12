@@ -3,6 +3,8 @@ description: >-
   Firebase Cloud Messaging and local notifications behind one API: foreground
   copies, taps, cold start and the FCM token, with no backend assumptions.
 version: 0.0.1
+repository: https://github.com/AppCraftTeam/appcraft_notifications-flutter
+issue_tracker: https://github.com/AppCraftTeam/appcraft_notifications-flutter/issues
 
 topics:
   - firebase
