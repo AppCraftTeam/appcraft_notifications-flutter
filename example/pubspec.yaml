@@ -1,0 +1,24 @@
+name: example
+description: Demonstration of the appcraft_notifications API.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.38.1"
+
+dependencies:
+  appcraft_notifications:
+    path: ../
+  firebase_core: ^4.13.0
+  firebase_messaging: ^16.5.0
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
